@@ -3,7 +3,7 @@
 **CSE477 Data Mining - Final Project**  
 Group 5: Student Lifestyle Patterns, East West University
 
-This project compares university student lifestyle habits and academic performance across a global cohort and a Bangladesh cohort. Datasets are used for academic purposes only; see Section 3B of the notebook for the full documentation table and limitations.
+This project compares university student lifestyle habits and academic performance across a global cohort and a Bangladesh cohort. Datasets are used for academic purposes only; interpret results in light of dataset-specific limitations.
 
 ## 1. Dataset sources
 
