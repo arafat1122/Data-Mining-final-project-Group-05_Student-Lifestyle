@@ -1,0 +1,7 @@
+Cohort,Algorithm,Structure_Details,Silhouette,Davies_Bouldin,ARI_vs_GPA_Tier,Interpretation
+"Global (n=3,000)",K-Means (k=3),"3 clusters, 0% noise",0.2246,1.4711,0.2128,"Forces every student into one of k compact, similar-sized groups"
+"Global (n=3,000)",Agglomerative Ward (k=3),"3 clusters, 0% noise",0.171,1.6317,0.2352,Builds a hierarchy by merging the pair that least increases variance; similar to k-Means but not identical
+"Global (n=3,000)","DBSCAN (eps=0.85, min=8)","1 cluster(s), 1.2% noise",,,-0.0001,Looks for dense regions; finds one dense cloud plus a few noise points
+"Bangladesh (n=3,000)",K-Means (k=3),"3 clusters, 0% noise",0.1874,1.6779,0.0417,"Forces every student into one of k compact, similar-sized groups"
+"Bangladesh (n=3,000)",Agglomerative Ward (k=3),"3 clusters, 0% noise",0.1429,1.9124,0.0131,Builds a hierarchy by merging the pair that least increases variance; similar to k-Means but not identical
+"Bangladesh (n=3,000)","DBSCAN (eps=0.85, min=8)","1 cluster(s), 3.1% noise",,,-0.0001,Looks for dense regions; finds one dense cloud plus a few noise points

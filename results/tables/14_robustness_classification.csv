@@ -1,0 +1,11 @@
+Cohort,Model,Original,Cleaned,Change_pts
+Bangladesh,Decision Tree,0.437,0.4383,0.1275
+Bangladesh,LightGBM,0.4448,0.4361,-0.8749
+Bangladesh,Naive Bayes,0.442,0.4415,-0.0496
+Bangladesh,Tuned Random Forest,0.4498,0.4417,-0.8095
+Bangladesh,XGBoost,0.4436,0.4373,-0.6337
+Global,Decision Tree,0.6683,0.67,0.17
+Global,LightGBM,0.6979,0.6963,-0.1637
+Global,Naive Bayes,0.6745,0.6729,-0.1571
+Global,Tuned Random Forest,0.6923,0.6926,0.0326
+Global,XGBoost,0.6967,0.6971,0.0371

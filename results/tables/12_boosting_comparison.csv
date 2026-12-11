@@ -1,0 +1,7 @@
+Cohort,Model,CV_Accuracy,CV_Macro_F1
+Global,Gradient Boosting,0.6942,0.6964
+Global,XGBoost,0.6967,0.6987
+Global,LightGBM,0.6979,0.7004
+Bangladesh,Gradient Boosting,0.4404,0.4326
+Bangladesh,XGBoost,0.4436,0.4318
+Bangladesh,LightGBM,0.4448,0.4344

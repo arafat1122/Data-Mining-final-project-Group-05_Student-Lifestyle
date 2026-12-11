@@ -1,0 +1,19 @@
+Cohort,Model,Class,Precision,Recall,F1,Support
+Global,Gaussian Naive Bayes,Low,0.769,0.722,0.744,676
+Global,Gaussian Naive Bayes,Medium,0.522,0.479,0.5,670
+Global,Gaussian Naive Bayes,High,0.707,0.81,0.755,654
+Global,Decision Tree (max_depth=6),Low,0.792,0.66,0.72,676
+Global,Decision Tree (max_depth=6),Medium,0.498,0.591,0.541,670
+Global,Decision Tree (max_depth=6),High,0.731,0.717,0.724,654
+Global,Tuned Random Forest,Low,0.764,0.749,0.756,676
+Global,Tuned Random Forest,Medium,0.525,0.56,0.542,670
+Global,Tuned Random Forest,High,0.761,0.726,0.743,654
+Bangladesh,Gaussian Naive Bayes,Low,0.488,0.549,0.517,335
+Bangladesh,Gaussian Naive Bayes,Medium,0.381,0.258,0.308,333
+Bangladesh,Gaussian Naive Bayes,High,0.491,0.587,0.535,332
+Bangladesh,Decision Tree (max_depth=6),Low,0.482,0.531,0.506,335
+Bangladesh,Decision Tree (max_depth=6),Medium,0.286,0.108,0.157,333
+Bangladesh,Decision Tree (max_depth=6),High,0.424,0.645,0.511,332
+Bangladesh,Tuned Random Forest,Low,0.51,0.543,0.526,335
+Bangladesh,Tuned Random Forest,Medium,0.369,0.24,0.291,333
+Bangladesh,Tuned Random Forest,High,0.453,0.581,0.509,332

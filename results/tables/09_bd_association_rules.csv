@@ -1,0 +1,39 @@
+Cohort,Antecedent,Consequent,Support,Confidence,Lift,Leverage,Conviction
+Bangladesh,Attend=Low + Study=Low,GPA_Tier=Low,0.0716,0.5947,1.772,0.0312,1.639
+Bangladesh,Attend=High + Study=High,GPA_Tier=High,0.0582,0.5369,1.6191,0.0223,1.443
+Bangladesh,Attend=Low + Sleep=Low,GPA_Tier=Low,0.0612,0.5359,1.5968,0.0229,1.432
+Bangladesh,Attend=Low + Study=Med,GPA_Tier=Low,0.055,0.5238,1.5608,0.0198,1.395
+Bangladesh,Attend=Low + Gender=Male,GPA_Tier=Low,0.093,0.5225,1.5568,0.0333,1.391
+Bangladesh,Attend=Low + Sleep=High,GPA_Tier=Low,0.0548,0.517,1.5405,0.0192,1.376
+Bangladesh,Attend=Low + Social=Low,GPA_Tier=Low,0.0772,0.5126,1.5275,0.0267,1.363
+Bangladesh,Attend=Low + Social=Med,GPA_Tier=Low,0.0458,0.5123,1.5265,0.0158,1.362
+Bangladesh,Attend=Low,GPA_Tier=Low,0.1676,0.5012,1.4934,0.0554,1.332
+Bangladesh,Attend=Med + Study=High,GPA_Tier=High,0.0532,0.4908,1.48,0.0173,1.313
+Bangladesh,Sleep=Med + Study=High,GPA_Tier=High,0.0528,0.4809,1.4502,0.0164,1.288
+Bangladesh,Attend=High + Sleep=Med,GPA_Tier=High,0.053,0.4715,1.422,0.0157,1.265
+Bangladesh,Attend=Low + Gender=Female,GPA_Tier=Low,0.0746,0.477,1.4213,0.0221,1.27
+Bangladesh,Attend=Low + Social=High,GPA_Tier=Low,0.0446,0.4725,1.4078,0.0129,1.259
+Bangladesh,Sleep=Low + Study=Low,GPA_Tier=Low,0.0542,0.4625,1.378,0.0149,1.236
+Bangladesh,Attend=High + Social=Med,GPA_Tier=High,0.0416,0.4551,1.3726,0.0113,1.227
+Bangladesh,Social=Med + Study=High,GPA_Tier=High,0.0424,0.4549,1.3719,0.0115,1.226
+Bangladesh,Attend=Low + Sleep=Med,GPA_Tier=Low,0.0516,0.4518,1.3464,0.0133,1.212
+Bangladesh,Social=High + Study=High,GPA_Tier=High,0.0416,0.4426,1.3346,0.0104,1.199
+Bangladesh,Gender=Female + Study=High,GPA_Tier=High,0.0634,0.4397,1.3259,0.0156,1.193
+Bangladesh,Sleep=High + Study=Low,GPA_Tier=Low,0.049,0.4414,1.3154,0.0117,1.189
+Bangladesh,Study=High,GPA_Tier=High,0.142,0.4359,1.3144,0.034,1.185
+Bangladesh,Gender=Male + Study=High,GPA_Tier=High,0.0786,0.4328,1.3052,0.0184,1.178
+Bangladesh,Attend=High + Gender=Female,GPA_Tier=High,0.0624,0.4228,1.2749,0.0135,1.158
+Bangladesh,Sleep=High + Study=High,GPA_Tier=High,0.0416,0.4194,1.2646,0.0087,1.151
+Bangladesh,Social=Low + Study=High,GPA_Tier=High,0.058,0.4185,1.262,0.012,1.149
+Bangladesh,Attend=High,GPA_Tier=High,0.139,0.4179,1.2603,0.0287,1.148
+Bangladesh,Social=Med + Study=Low,GPA_Tier=Low,0.0406,0.4229,1.2602,0.0084,1.151
+Bangladesh,Attend=High + Sleep=Low,GPA_Tier=High,0.0498,0.4178,1.2599,0.0103,1.148
+Bangladesh,Social=Low + Study=Low,GPA_Tier=Low,0.0652,0.4212,1.255,0.0132,1.148
+Bangladesh,Gender=Male + Study=Low,GPA_Tier=Low,0.0806,0.4211,1.2548,0.0164,1.148
+Bangladesh,Study=Low,GPA_Tier=Low,0.148,0.4205,1.2528,0.0299,1.146
+Bangladesh,Gender=Female + Study=Low,GPA_Tier=Low,0.0674,0.4197,1.2505,0.0135,1.145
+Bangladesh,Attend=High + Gender=Male,GPA_Tier=High,0.0766,0.4141,1.2487,0.0153,1.141
+Bangladesh,Social=High + Study=Low,GPA_Tier=Low,0.0422,0.417,1.2425,0.0082,1.14
+Bangladesh,Attend=Med + Sleep=High,GPA_Tier=High,0.0416,0.4103,1.2372,0.008,1.133
+Bangladesh,Sleep=Low + Study=High,GPA_Tier=High,0.0476,0.4075,1.229,0.0089,1.128
+Bangladesh,Attend=High + Study=Med,GPA_Tier=High,0.0448,0.4073,1.2282,0.0083,1.128

@@ -1,0 +1,10 @@
+Cohort,Model,CV_Accuracy_Mean,CV_Accuracy_Std,CV_Macro_F1_Mean,CV_Macro_F1_Std
+Global (4 Core Features),Dummy Baseline (Most Frequent),0.3377,0.0002,0.1683,0.0001
+Global (4 Core Features),Gaussian Naive Bayes,0.6745,0.0075,0.6711,0.0082
+Global (4 Core Features),Decision Tree (max_depth=6),0.669,0.0056,0.6715,0.006
+Global (4 Core Features),Tuned Random Forest,0.6916,0.0077,0.694,0.0083
+Bangladesh (4 Core Features),Dummy Baseline (Most Frequent),0.3356,0.0005,0.1675,0.0002
+Bangladesh (4 Core Features),Gaussian Naive Bayes,0.442,0.0174,0.4297,0.0148
+Bangladesh (4 Core Features),Decision Tree (max_depth=6),0.4356,0.0049,0.4295,0.0138
+Bangladesh (4 Core Features),Tuned Random Forest,0.4418,0.0123,0.43,0.0097
+Global (Extended 27-Col Features),Random Forest (Full Non-Leakage),0.6994,0.0096,0.6998,0.0103

@@ -1,0 +1,11 @@
+,Global,Bangladesh
+Dataset name,Global University Students - Performance & Habits,Bangladesh University Students (Student_data.csv)
+Source,ADD: dataset title + URL/citation for the Global dataset,ADD: dataset title + URL/citation for the Bangladesh dataset
+Number of records,"10,000","5,000"
+Number of attributes,27,10
+Numerical attributes,"17: age, university_year, GPA, study_hours_per_day, class_attendance_percent, sleep_hours, screen_time_hours, social_media_hours, gaming_hours, exercise_hours_per_week, mental_stress_level, AI_tool_usage_hours, exam_preparation_days, coffee_consumption_per_day, extracurricular_hours_per_week, final_exam_score, assignment_score","7: Age, Attendance_Pct, Study_Hours_Per_Day, Previous_CGPA, Sleep_Hours, Social_Hours_Week, Final_CGPA"
+Categorical attributes,"10: student_id, gender, country, major, part_time_job, relationship_status, family_income_level, internet_quality, favorite_AI_tool, note_taking_method","3: Student_ID, Gender, Major"
+Target/class attribute,GPA -> GPA_Tier (Low/Medium/High tertiles),Final_CGPA -> GPA_Tier (Low/Medium/High tertiles)
+Leakage-prone attributes (excluded),"final_exam_score, assignment_score",Previous_CGPA
+Missing values,"favorite_AI_tool (1,720)",None
+Dataset limitations,"Likely synthetic/benchmark data (exact 5,001 Male / 4,999 Female split, smooth distributions); self-reported habits; single snapshot; associations only, no causal claims.",Only 10 attributes; no institutional/socio-economic/stress covariates; Social_Hours_Week is weekly (converted to daily); study hours reach 14 h/day; self-reported.

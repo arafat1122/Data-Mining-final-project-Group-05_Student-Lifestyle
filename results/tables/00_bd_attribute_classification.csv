@@ -1,0 +1,11 @@
+Column,Pandas_Dtype,Mining_Type,Measurement_Scale,Unique_Values,Project_Role
+Student_ID,object,Identifier (Exclude),Nominal,5000,Identifier (Exclude)
+Gender,object,Binary,Nominal,2,Cohort-Specific Feature
+Age,int64,Discrete,Ratio,7,Cohort-Specific Feature
+Major,object,Nominal,Nominal,6,Cohort-Specific Feature
+Attendance_Pct,float64,Continuous,Ratio,521,Harmonized Core Feature
+Study_Hours_Per_Day,float64,Continuous,Ratio,139,Harmonized Core Feature
+Previous_CGPA,float64,Continuous,Ratio,230,Target Leakage (Exclude)
+Sleep_Hours,float64,Continuous,Ratio,61,Harmonized Core Feature
+Social_Hours_Week,int64,Discrete,Ratio,21,Harmonized Core Feature
+Final_CGPA,float64,Continuous,Ratio,229,Target Variable

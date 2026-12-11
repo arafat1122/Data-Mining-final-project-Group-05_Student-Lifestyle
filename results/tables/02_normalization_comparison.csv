@@ -1,0 +1,7 @@
+Cohort,Method,Mean_of_Means,Mean_of_Stds,Min_Val,Max_Val
+Global,Z-Score (StandardScaler),0.0,1.0001,-4.6711,3.9955
+Global,"Min-Max [0, 1]",0.5146,0.177,0.0,1.0
+Global,Robust (Median/IQR),-0.0362,0.6987,-3.0625,2.95
+Bangladesh,Z-Score (StandardScaler),-0.0,1.0001,-4.4764,4.2864
+Bangladesh,"Min-Max [0, 1]",0.5002,0.1841,0.0,1.0
+Bangladesh,Robust (Median/IQR),0.024,0.7049,-2.9873,2.9965

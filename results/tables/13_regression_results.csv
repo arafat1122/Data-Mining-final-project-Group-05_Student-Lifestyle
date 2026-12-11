@@ -1,0 +1,9 @@
+Cohort,Model,R2,MAE
+Global,Dummy (always mean GPA),-0.0,0.327
+Global,Linear Regression,0.69,0.173
+Global,Random Forest,0.714,0.157
+Global,XGBoost,0.718,0.157
+Bangladesh,Dummy (always mean GPA),-0.002,0.418
+Bangladesh,Linear Regression,0.138,0.386
+Bangladesh,Random Forest,0.155,0.381
+Bangladesh,XGBoost,0.163,0.38

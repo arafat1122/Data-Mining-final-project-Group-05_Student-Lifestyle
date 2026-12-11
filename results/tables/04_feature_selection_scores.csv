@@ -1,0 +1,5 @@
+Feature,Global_MI_Score,Global_Abs_Corr,BD_MI_Score,BD_Abs_Corr,Global_Var_Z,BD_Var_Z
+attendance_pct,0.2998,0.7438,0.0501,0.3028,1.0,1.0
+study_hours_day,0.3357,0.7172,0.0269,0.2309,1.0,1.0
+sleep_hours_day,0.0208,0.2316,0.0046,0.0026,1.0,1.0
+social_hours_day,0.0315,0.2333,0.0,0.0049,1.0,1.0

@@ -1,0 +1,7 @@
+Cohort,Algorithm,Structure_Details,Silhouette,Davies_Bouldin,ARI_vs_GPA_Tier
+"Global (n=3,000)",K-Means (k=3),"3 clusters, 0% noise",0.2246,1.4711,0.2128
+"Global (n=3,000)",Agglomerative Ward (k=3),"3 clusters, 0% noise",0.171,1.6317,0.2352
+"Global (n=3,000)","DBSCAN (eps=0.85, min=8)","1 cluster(s), 1.2% noise",,,-0.0001
+"Bangladesh (n=3,000)",K-Means (k=3),"3 clusters, 0% noise",0.1874,1.6779,0.0417
+"Bangladesh (n=3,000)",Agglomerative Ward (k=3),"3 clusters, 0% noise",0.1429,1.9124,0.0131
+"Bangladesh (n=3,000)","DBSCAN (eps=0.85, min=8)","1 cluster(s), 3.1% noise",,,-0.0001

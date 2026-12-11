@@ -1,0 +1,21 @@
+Cohort,Antecedent,Consequent,Support,Confidence,Lift,Frequent (sup>=0.05),Reliable (conf>=0.60),Interesting (lift>=1.5),Useful (behavioural antecedent)
+Global,Social=Low + Study=High,GPA_Tier=High,0.0877,0.8281,2.5318,True,True,True,True
+Global,Sleep=High + Study=High,GPA_Tier=High,0.0894,0.8255,2.5236,True,True,True,True
+Global,Sleep=Low + Study=Low,GPA_Tier=Low,0.0972,0.8351,2.4728,True,True,True,True
+Global,Social=High + Study=Low,GPA_Tier=Low,0.0906,0.835,2.4727,True,True,True,True
+Global,Attend=Low + Study=Low,GPA_Tier=Low,0.1957,0.8349,2.4723,True,True,True,True
+Global,Attend=High + Study=High,GPA_Tier=High,0.1787,0.7925,2.4227,True,True,True,True
+Global,Attend=High + Sleep=High,GPA_Tier=High,0.0941,0.7632,2.3332,True,True,True,True
+Global,Attend=Low + Sleep=Low,GPA_Tier=Low,0.1127,0.787,2.3305,True,True,True,True
+Global,Attend=High + Social=Low,GPA_Tier=High,0.0974,0.7527,2.3011,True,True,True,True
+Global,Attend=Low + Social=High,GPA_Tier=Low,0.1097,0.7709,2.2828,True,True,True,True
+Bangladesh,Attend=Low + Study=Low,GPA_Tier=Low,0.0716,0.5947,1.772,True,False,True,True
+Bangladesh,Attend=High + Study=High,GPA_Tier=High,0.0582,0.5369,1.6191,True,False,True,True
+Bangladesh,Attend=Low + Sleep=Low,GPA_Tier=Low,0.0612,0.5359,1.5968,True,False,True,True
+Bangladesh,Attend=Low + Study=Med,GPA_Tier=Low,0.055,0.5238,1.5608,True,False,True,True
+Bangladesh,Attend=Low + Gender=Male,GPA_Tier=Low,0.093,0.5225,1.5568,True,False,True,False
+Bangladesh,Attend=Low + Sleep=High,GPA_Tier=Low,0.0548,0.517,1.5405,True,False,True,True
+Bangladesh,Attend=Low + Social=Low,GPA_Tier=Low,0.0772,0.5126,1.5275,True,False,True,True
+Bangladesh,Attend=Low + Social=Med,GPA_Tier=Low,0.0458,0.5123,1.5265,False,False,True,True
+Bangladesh,Attend=Low,GPA_Tier=Low,0.1676,0.5012,1.4934,True,False,False,True
+Bangladesh,Attend=Med + Study=High,GPA_Tier=High,0.0532,0.4908,1.48,True,False,False,True

@@ -1,0 +1,3 @@
+Cohort,Best_k_by_silhouette,Silhouette_at_best_k,Silhouette_at_k3,Silhouette_range_k2_to_k6,ARI_k3_vs_GPA_tier
+Global,2,0.2779,0.2246,0.067,0.2128
+Bangladesh,5,0.1926,0.1874,0.012,0.0417

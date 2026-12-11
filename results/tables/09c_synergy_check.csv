@@ -1,0 +1,7 @@
+Cohort,Antecedent,Support,Confidence,Lift
+Global,Study=High,0.23,0.6959,2.128
+Global,Attend=High,0.2166,0.6846,2.093
+Global,Study=High + Attend=High,0.1787,0.7925,2.423
+Bangladesh,Study=High,0.142,0.4359,1.314
+Bangladesh,Attend=High,0.139,0.4179,1.26
+Bangladesh,Study=High + Attend=High,0.0582,0.5369,1.619

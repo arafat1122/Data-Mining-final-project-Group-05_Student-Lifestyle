@@ -1,0 +1,6 @@
+Cohort,Attribute,Levels,Dominant,Dominant_%,Rarest,Rarest_%
+Global,gender,2,Male,50.0,Female,50.0
+Global,major,10,Biology,10.2,Law,9.8
+Global,favorite_ai_tool,5,ChatGPT,21.2,No_AI_Tool,17.2
+Bangladesh,gender,2,Male,55.0,Female,45.0
+Bangladesh,major,6,Psychology,17.4,Computer Science,15.9

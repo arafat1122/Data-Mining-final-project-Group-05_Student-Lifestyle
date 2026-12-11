@@ -1,0 +1,7 @@
+Cohort,Scaler,Silhouette,ARI_vs_ZScore_clusters
+Global,Z-Score (StandardScaler),0.2243,1.0
+Global,"Min-Max [0, 1]",0.2255,0.9318
+Global,Robust (Median/IQR),0.2218,0.9408
+Bangladesh,Z-Score (StandardScaler),0.1873,1.0
+Bangladesh,"Min-Max [0, 1]",0.2094,0.2453
+Bangladesh,Robust (Median/IQR),0.1865,0.2588

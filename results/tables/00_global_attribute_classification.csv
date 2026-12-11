@@ -1,0 +1,28 @@
+Column,Pandas_Dtype,Mining_Type,Measurement_Scale,Unique_Values,Project_Role
+student_id,object,Identifier (Exclude),Nominal,10000,Identifier (Exclude)
+age,int64,Discrete,Ratio,11,Cohort-Specific Feature
+gender,object,Binary,Nominal,2,Cohort-Specific Feature
+country,object,Nominal,Nominal,13,Cohort-Specific Feature
+major,object,Nominal,Nominal,10,Cohort-Specific Feature
+university_year,int64,Discrete,Ordinal / Interval,4,Cohort-Specific Feature
+GPA,float64,Continuous,Ratio,189,Target Variable
+study_hours_per_day,float64,Continuous,Ratio,84,Harmonized Core Feature
+class_attendance_percent,int64,Discrete,Ratio,50,Harmonized Core Feature
+sleep_hours,float64,Continuous,Ratio,66,Harmonized Core Feature
+screen_time_hours,float64,Continuous,Ratio,110,Cohort-Specific Feature
+social_media_hours,float64,Continuous,Ratio,79,Harmonized Core Feature
+gaming_hours,float64,Continuous,Ratio,63,Cohort-Specific Feature
+exercise_hours_per_week,float64,Continuous,Ratio,96,Cohort-Specific Feature
+part_time_job,object,Binary,Nominal,2,Cohort-Specific Feature
+relationship_status,object,Binary,Nominal,2,Cohort-Specific Feature
+family_income_level,object,Ordinal,Ordinal,3,Cohort-Specific Feature
+internet_quality,object,Ordinal,Ordinal,3,Cohort-Specific Feature
+mental_stress_level,float64,Continuous,Ordinal / Interval,77,Cohort-Specific Feature
+AI_tool_usage_hours,float64,Continuous,Ratio,48,Cohort-Specific Feature
+favorite_AI_tool,object,Nominal,Nominal,4,Cohort-Specific Feature
+note_taking_method,object,Nominal,Nominal,3,Cohort-Specific Feature
+exam_preparation_days,int64,Discrete,Ratio,30,Cohort-Specific Feature
+coffee_consumption_per_day,int64,Discrete,Ratio,9,Cohort-Specific Feature
+extracurricular_hours_per_week,float64,Continuous,Ratio,107,Cohort-Specific Feature
+final_exam_score,int64,Discrete,Ratio,43,Target Leakage (Exclude)
+assignment_score,int64,Discrete,Ratio,40,Target Leakage (Exclude)

@@ -1,0 +1,11 @@
+Cohort,Distance_Metric,Mean_Distance,Std_Distance,Min_Distance,Max_Distance
+Global (n=500 rand),Euclidean,2.5724,1.0128,0.0678,7.5446
+Global (n=500 rand),Cityblock,4.3911,1.8516,0.0678,13.4483
+Global (n=500 rand),Cosine,0.9978,0.5433,0.0005,1.9993
+Global (n=500 rand),Correlation,0.9984,0.6184,0.0,2.0
+Bangladesh (n=500 rand),Euclidean,2.6657,1.0099,0.0389,7.4553
+Bangladesh (n=500 rand),Cityblock,4.4846,1.7645,0.0389,13.923
+Bangladesh (n=500 rand),Cosine,0.9965,0.4999,0.0,1.9997
+Bangladesh (n=500 rand),Correlation,0.9966,0.5777,0.0,2.0
+Global (n=500 rand),Jaccard (Gender+Major),0.7832,0.2421,0.0,1.0
+Bangladesh (n=500 rand),Jaccard (Gender+Major),0.7453,0.2788,0.0,1.0

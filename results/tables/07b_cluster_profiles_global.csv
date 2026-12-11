@@ -1,0 +1,4 @@
+Cluster,Profile,attendance_pct,study_hours_day,sleep_hours_day,social_hours_day,gpa,Count,%_High_tier,Effort_z,Yield_z
+0,"C0: Low-Effort / Low-Yield (Disengaged) (high social, short sleep)",78.77,2.08,6.77,3.11,3.22,3231,1.4,-1.07,-1.0
+1,"C1: Consistent Performers (low social, short sleep)",96.37,4.04,6.75,1.6,3.82,3630,49.3,0.48,0.51
+2,"C2: Consistent Performers (high social, long sleep)",95.75,4.36,7.57,3.86,3.79,3139,45.8,0.55,0.44
